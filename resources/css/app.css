@@ -9,3 +9,13 @@
     --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
         'Segoe UI Symbol', 'Noto Color Emoji';
 }
+
+.newly-added {
+    animation: highlightFadeOut 2s ease-out;
+    padding: 0.5rem;
+    border-radius: 0.25rem;
+}
+
+.fade-out {
+    animation: fadeOut 3s forwards;
+}

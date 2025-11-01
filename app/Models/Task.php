@@ -12,6 +12,8 @@ class Task extends Model
 
     protected $fillable = [
         'description',
+        'due_date',
+        'done',
     ];
 
     protected $casts = [
